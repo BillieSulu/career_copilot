@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+anthropic
+pypdf
+python-docx
+python-dotenv
+python-multipart
+httpx
+pytest
+ruff
