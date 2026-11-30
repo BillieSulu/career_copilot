@@ -1,7 +1,39 @@
-venv/
+# Environment variables
 .env
+.env.*
+
+# Allow example configuration
+!.env.example
+
+# Python virtual environments
+env/
+venv/
+.venv/
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend dependencies
+frontend/node_modules/
+
+# Build files
+frontend/dist/
+
+# Test cache
 .pytest_cache/
-.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# backup
+backup/
+
+#user files 
 uploads/

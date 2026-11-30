@@ -1,7 +1,7 @@
 fastapi
 uvicorn[standard]
 pydantic
-anthropic
+google-genai
 pypdf
 python-docx
 python-dotenv
